@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+openpyxl
+xlsxwriter
+altair
+numpy
+pyinstaller
